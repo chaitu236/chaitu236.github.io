@@ -3,8 +3,8 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
+        <meta name="description" content="Chaitanya Vadrevu, Principal Software Engineer working on embedded Linux, the Linux kernel, and Yocto/OpenEmbedded." />
+        <meta name="author" content="Chaitanya Vadrevu" />
         <title>Chaitanya Vadrevu</title>
         <link rel="icon" href="assets/img/favicon.svg" />
         <!-- Font Awesome icons (free version)-->
@@ -12,26 +12,25 @@
         <!-- Google fonts-->
         <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
         <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-        <!-- Devicon fonts-->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" integrity="sha384-DjehTlU5SubGD1zUGe78SkwLgw+q2y9DXnmy3EaDbXA9nvFMPW3LP5verNrWr9rW" crossorigin="anonymous">
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
+        <link href="css/custom.css" rel="stylesheet" />
     </head>
     <body id="page-top">
         <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
             <a class="navbar-brand js-scroll-trigger" href="#page-top">
                 <span class="d-block d-lg-none">Chaitanya Vadrevu</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.png" alt="..." /></span>
+                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.png" alt="Chaitanya Vadrevu" /></span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Open Source</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
                 </ul>
             </div>
         </nav>
@@ -40,173 +39,151 @@
             <!-- About-->
             <section class="resume-section" id="about">
                 <div class="resume-section-content">
-                    <h1 class="mb-0">
+                    <h1 class="mb-2">
                         Chaitanya
                         <span class="text-primary">Vadrevu</span>
                     </h1>
-                    <p class="lead mb-5">I am a Software Engineer with experience in embedded software.</p>
+                    <div class="subheading mb-3">Principal Software Engineer, Embedded Linux</div>
+                    <p class="lead mb-4">I'm tech lead for RTOS team behind NI Linux Real-Time, the Yocto/OpenEmbedded-based Linux distribution that runs on NI hardware such as CompactRIO and PXI controllers. I have more than a decade of experience in embedded Linux, spanning Yocto/OpenEmbedded, the Linux kernel, and device drivers.</p>
                     <div class="social-icons">
-                        <a class="social-icon" href="https://www.linkedin.com/in/chaitanyavadrevu"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="https://github.com/chaitu236"><i class="fab fa-github"></i></a>
+                        <a class="social-icon" href="https://www.linkedin.com/in/chaitanyavadrevu" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="social-icon" href="https://github.com/chaitu236" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     </div>
+                    <div class="print-links">linkedin.com/in/chaitanyavadrevu &nbsp;|&nbsp; github.com/chaitu236 &nbsp;|&nbsp; www.chaitanyavadrevu.com</div>
                 </div>
             </section>
             <hr class="m-0" />
             <!-- Experience-->
             <section class="resume-section" id="experience">
                 <div class="resume-section-content">
-                    <h2 class="mb-5">Experience</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Principal Software Engineer</h3>
-                            <div class="subheading mb-3">Emerson (NI is now part of Emerson)</div>
-                            <p>RTOS group</p>
+                    <h2>Experience</h2>
+                    <div class="entry">
+                        <h3 class="mb-0">NI (National Instruments), now part of Emerson</h3>
+                        <div class="role">
+                            <div class="entry-head">
+                                <h4 class="subheading">Principal Software Engineer, RTOS team</h4>
+                                <span class="entry-date">Feb 2024 – Present</span>
+                            </div>
+                            <ul>
+                                <li>Serve as tech lead and maintain NI's Yocto/OpenEmbedded and Linux kernel repositories.</li>
+                                <li>Led the ARM modernization of NI Linux Real-Time, bringing ARM controllers onto the same Yocto release as x64 and porting the ARM kernel from Linux 4.14 to 6.18.</li>
+                                <li>Maintain support for controllers with only 256 MB of RAM and 512 MB of storage as the software grows.</li>
+                                <li>Diagnose complex kernel and distribution issues in areas such as real-time scheduling, USB, boot performance, and memory usage.</li>
+                                <li>Built a USB-based system replication tool that lets customers copy a controller's full disk image to other controllers.</li>
+                            </ul>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">Feb 2024 - Present</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Senior Software Engineer</h3>
-                            <div class="subheading mb-3">Emerson (NI is now part of Emerson)</div>
-                            <p>RTOS group</p>
+                        <div class="role">
+                            <div class="entry-head">
+                                <h4 class="subheading">Senior Software Engineer, RTOS team</h4>
+                                <span class="entry-date">Aug 2019 – Feb 2024</span>
+                            </div>
+                            <ul>
+                                <li>Developed and maintained the Yocto/OpenEmbedded layers behind NI Linux Real-Time, including system startup, provisioning, and packaging.</li>
+                                <li>Helped open up the distribution's development by moving core components from an internal codebase to the public Yocto layer.</li>
+                                <li>Resolved critical bugs across the software stack, in components such as Yocto's pseudo, glibc, Go, and the Linux kernel.</li>
+                            </ul>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">Aug 2019 - Feb 2024</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Staff Software Engineer</h3>
-                            <div class="subheading mb-3">NI (formerly National Instruments)</div>
-                            <p>Linux and Windows device driver development for Timing and Synchronization PXI(e) modules. </p>
+                        <div class="role">
+                            <div class="entry-head">
+                                <h4 class="subheading">Staff Software Engineer</h4>
+                                <span class="entry-date">Jul 2016 – Aug 2019</span>
+                            </div>
+                            <p>Developed Linux and Windows device drivers for PXI and PXIe timing and synchronization modules.</p>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">Jul 2016 - Aug 2019</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Software Engineer Intern</h3>
-                            <div class="subheading mb-3">National Instruments</div>
-                            <p>Linux device driver development for next generation FPGA based products.</p>
+                        <div class="role">
+                            <div class="entry-head">
+                                <h4 class="subheading">Software Engineer Intern</h4>
+                                <span class="entry-date">Jun 2015 – Aug 2015</span>
+                            </div>
+                            <p>Developed Linux device drivers for next-generation FPGA-based products.</p>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">Jun 2015 - Aug 2015</span></div>
                     </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Senior Software Engineer</h3>
-                            <div class="subheading mb-3">Samsung R&D Institute India - Bangalore</div>
-                            <p>Linux device driver development for Android devices.</p>
+                    <div class="entry">
+                        <div class="entry-head">
+                            <h3>Samsung R&amp;D Institute India, Bangalore</h3>
+                            <span class="entry-date">Jan 2012 – Jul 2014</span>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">Jan 2012 - Jul 2014</span></div>
+                        <div class="subheading">Senior Software Engineer</div>
+                        <ul>
+                            <li>Developed Linux device drivers for Android devices, mainly for touchscreens.</li>
+                            <li>Fixed critical issues on more than 30 models, including the flagship Galaxy S series.</li>
+                        </ul>
                     </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Jr. Game Programmer</h3>
-                            <div class="subheading mb-3">Gameloft</div>
-                            <p>Game development for Android and J2ME enabled phones.</p>
+                    <div class="entry">
+                        <div class="entry-head">
+                            <h3>Gameloft</h3>
+                            <span class="entry-date">Dec 2011 – Jan 2012</span>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">Dec 2011 - Jan 2012</span></div>
+                        <div class="subheading">Junior Game Programmer</div>
+                        <p>Fixed porting and stability issues in Android and J2ME games such as Sonic the Hedgehog, Gangstar Rio, and Tintin.</p>
                     </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Open source and projects-->
+            <section class="resume-section" id="projects">
+                <div class="resume-section-content">
+                    <h2>Open Source and Projects</h2>
+                    <div class="entry">
+                        <h3><a href="https://github.com/torvalds/linux/blob/master/drivers/tty/serial/8250/8250_ni.c">Linux kernel: NI UART driver</a></h3>
+                        <p>Maintainer of NI's UART driver in mainline Linux, which I helped upstream.</p>
+                    </div>
+                    <div class="entry">
+                        <h3><a href="https://github.com/ni/kernelshark-wasm">KernelShark in the browser</a></h3>
+                        <p>Ported the KernelShark trace viewer to WebAssembly, so Linux kernel traces can be viewed in a web browser.</p>
+                    </div>
+                    <div class="entry">
+                        <h3>Yocto and OpenEmbedded</h3>
+                        <p>Contributed patches upstream.</p>
+                    </div>
+                    <div class="entry">
+                        <h3><a href="https://www.playtak.com">playtak.com</a></h3>
+                        <p>Created an open-source 3D online version of the board game Tak in JavaScript, Java, and Ruby on Rails. It grew to more than 9,000 registered users and 330,000 games. Handed it over to the US Tak Association, which now maintains it.</p>
+                    </div>
+                    <div class="entry">
+                        <h3>Graduate projects</h3>
+                        <p>Wrote an optimizing compiler and added automatic loop parallelization to a Fortran compiler. Also built a website for looking up past course grades, which served thousands of queries.</p>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Skills-->
+            <section class="resume-section" id="skills">
+                <div class="resume-section-content">
+                    <h2>Skills</h2>
+                    <dl class="skills">
+                        <dt>Embedded Linux</dt>
+                        <dd>Yocto/OpenEmbedded, x64 and ARM platforms</dd>
+                        <dt>Kernel</dt>
+                        <dd>Device drivers, PREEMPT_RT, debugging and tracing</dd>
+                        <dt>Languages</dt>
+                        <dd>C, C++, Python, Shell, JavaScript</dd>
+                    </dl>
                 </div>
             </section>
             <hr class="m-0" />
             <!-- Education-->
             <section class="resume-section" id="education">
                 <div class="resume-section-content">
-                    <h2 class="mb-5">Education</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Texas A&M University - College Station</h3>
-                            <div class="subheading mb-3">Masters, Computer Science</div>
-                            <p>GPA: 4.00</p>
-                            <p>Coursework: Computer Architecture, Compiler Design, Advanced Compiler Design, Analysis of
-                               Algorithms, Software Engineering, Real-Time Operating Systems, Digital Image</p>
+                    <h2>Education</h2>
+                    <div class="entry">
+                        <div class="entry-head">
+                            <h3>Texas A&amp;M University, College Station</h3>
+                            <span class="entry-date">Aug 2014 – May 2016</span>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">Aug 2014 - May 2016</span></div>
+                        <div class="subheading">Master's, Computer Science</div>
+                        <p>GPA: 4.00. Coursework included real-time operating systems, computer architecture, and compiler design.</p>
                     </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Jawaharlal Nehru Technological University Hyderabad</h3>
-                            <div class="subheading mb-3">B.Tech, Electrical and Electronics</div>
-                            <p>81.55 %</p>
+                    <div class="entry">
+                        <div class="entry-head">
+                            <h3>Jawaharlal Nehru Technological University Hyderabad</h3>
+                            <span class="entry-date">Sep 2006 – Jun 2010</span>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">Sep 2006 - Jun 2010</span></div>
+                        <div class="subheading">B.Tech, Electrical and Electronics</div>
+                        <p>Graduated with 81.55%.</p>
                     </div>
                 </div>
             </section>
-            <hr class="m-0" />
-            <!-- Projects -->
-            <section class="resume-section" id="projects">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Projects</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">www.playtak.com
-                              <a href="https://www.playtak.com" target="_blank">
-                                <i class="fa-solid fa-link"></i>
-                              </a>
-                            </h3>
-                            <div class="subheading mb-3"></div>
-                            <p> Created 3D online version of Tak, a board game. 9000+ registered users, 330000+ games.</p>
-                            <p> Languages: Java, Ruby, Rails, Javascript, HTML5</p>
-                        </div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Optimizing Fortran Compiler</h3>
-                            <div class="subheading mb-3"></div>
-                            <p> Implemented optimization passes for a source to source Fortran compiler using Minipolaris framework for Advanced Compiler Design course. Parallelized loops by adding OpenMP annotations</p>
-                            <p> Languages: C++ </p>
-                        </div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Optimizing DECAF Compiler</h3>
-                            <div class="subheading mb-3"></div>
-                            <p> Wrote a compiler for DECAF language right from lexing, parsing upto code generation and optimizations.</p>
-                            <p> Languages: C++ </p>
-                        </div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Gradesearch</h3>
-                            <div class="subheading mb-3"></div>
-                            <p> Created a website to search for previous sem grades of TAMU courses. Served thousands of queries.</p>
-                            <p> Languages: Ruby, Rails</p>
-                        </div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Image Synthesis</h3>
-                            <div class="subheading mb-3"></div>
-                            <p> Implemented ray tracer, texture mapping, specular reflection, ambient occlusion, etc for image synthesis course.</p>
-                            <p> Languages: C++ </p>
-                        </div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Image Manipulation</h3>
-                            <div class="subheading mb-3"></div>
-                            <p> Implemented filters, affine/non-affine transformations, seam carving for image manipulation.</p>
-                            <p> Languages: C++ </p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-
-            <!-- Skills-->
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Skills</h2>
-                    <div class="subheading mb-3">Programming Languages</div>
-                    <ul class="list-inline dev-icons">
-                        <li class="list-inline-item"><i class="devicon-c-plain"></i></li>
-                        <li class="list-inline-item"><i class="devicon-cplusplus-plain"></i></li>
-                        <li class="list-inline-item"><i class="devicon-python-plain"></i></li>
-                        <li class="list-inline-item"><i class="devicon-javascript-plain"></i></li>
-                        <li class="list-inline-item"><i class="devicon-html5-plain"></i></li>
-                    </ul>
-                </div>
-            </section>
-            <hr class="m-0" />
         </div>
         <!-- Bootstrap core JS-->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
