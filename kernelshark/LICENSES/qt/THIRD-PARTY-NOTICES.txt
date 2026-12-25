@@ -1,0 +1,159 @@
+Qt 6.4.2 for WebAssembly
+Copyright (C) The Qt Company Ltd. and other contributors.
+Open-source WASM platform and loader: GPL version 3.
+Source license alternatives and dependency notices are retained below.
+
+HarfBuzz-NG
+Declared license: MIT
+License text: qtbase/src/3rdparty/harfbuzz-ng/COPYING
+Copyright © 2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020  Google, Inc.
+Copyright © 2018,2019,2020  Ebrahim Byagowi
+Copyright © 2019,2020  Facebook, Inc.
+Copyright © 2012  Mozilla Foundation
+Copyright © 2011  Codethink Limited
+Copyright © 2008,2010  Nokia Corporation and/or its subsidiary(-ies)
+Copyright © 2009  Keith Stribley
+Copyright © 2009  Martin Hosken and SIL International
+Copyright © 2007  Chris Wilson
+Copyright © 2005,2006,2020,2021  Behdad Esfahbod
+Copyright © 2005  David Turner
+Copyright © 2004,2007,2008,2009,2010  Red Hat, Inc.
+Copyright © 1998-2004  David Turner and Werner Lemberg
+
+
+Freetype 2
+Declared license: FTL OR GPL-2.0
+License text: qtbase/src/3rdparty/freetype/LICENSE.txt
+Copyright (c) 2007-2014 Adobe Systems Incorporated
+Copyright (c) 2004-2022 Albert Chin-A-Young
+Copyright (c) 2018-2022 Armin Hasitzka, David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2000 Computing Research Labs, New Mexico State University
+Copyright (c) 2018-2022 David Turner, Robert Wilhelm, Dominik Rottsches, and Werner Lemberg
+Copyright (c) 2004-2022 David Turner, Robert Wilhelm, Werner Lemberg and George Williams
+Copyright (c) 2022 David Turner, Robert Wilhelm, Werner Lemberg, and Moazin Khatti
+Copyright (c) 2008-2022 David Turner, Robert Wilhelm, Werner Lemberg, and suzuki toshiya
+Copyright (c) 2003-2022 David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2005-2022 David Turner
+Copyright (c) 2007-2022 Derek Clegg and Michael Toftdal
+Copyright (c) 2007 Dmitry Timoshkov
+Copyright (c) 2001-2015 Francesco Zappa Nardelli
+Copyright (c) 2005, 2007, 2008, 2013 George Williams
+Copyright (c) 2013 Google, Inc. Google Author(s) Behdad Esfahbod
+Copyright (c) 2013-2022 Google, Inc.
+Copyright (c) 2003 Huw D M Davies for Codeweavers
+Copyright (c) 2010-2022 Joel Klinghed
+Copyright (c) 1996-2022 Just van Rossum, David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2003-2022 Masatake YAMATO and Redhat K.K.
+Copyright (c) 2004-2022 Masatake YAMATO, Redhat K.K, David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2019-2022 Nikhil Ramakrishnan, David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2009-2022 Oran Agra and Mickey Gabel
+Copyright (c) 2007-2022 Rahul Bhalerao <rahul.bhalerao@redhat.com>
+Copyright (c) 2002-2022 Roberto Alameda
+Copyright (c) 2015-2022 Werner Lemberg
+Copyright (c) 2004-2022 suzuki toshiya, Masatake YAMATO, Red Hat K.K., David Turner, Robert Wilhelm, and Werner Lemberg
+
+Freetype 2 - zlib
+Declared license: Zlib
+License text: qtbase/src/3rdparty/freetype/ZLIB-LICENSE.txt
+Copyright (C) 1995-2022 Jean-loup Gailly and Mark Adler
+
+Freetype 2 - Bitmap Distribution Format (BDF) support
+Declared license: MIT
+License text: qtbase/src/3rdparty/freetype/BDF-LICENSE.txt
+Copyright (c) 2000 Computing Research Labs, New Mexico State University
+Copyright (c) 2001-2014 Francesco Zappa Nardelli
+
+Freetype 2 - Portable Compiled Format (PCF) support
+Declared license: MIT AND MIT-open-group
+License text: qtbase/src/3rdparty/freetype/PCF-LICENSE.txt
+Copyright (c) 2001, 2012 David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2000-2014 Francesco Zappa Nardelli
+Copyright (c) 1990, 1994, 1998 The Open Group
+
+LibPNG
+Declared license: Libpng AND libpng-2.0
+License text: qtbase/src/3rdparty/libpng/LICENSE
+Copyright (c) 1995-2022 The PNG Reference Library Authors
+Copyright (c) 2000-2022 Cosmin Truta
+Copyright (c) 1998-2018 Glenn Randers-Pehrson
+Copyright (c) 1996-1997 Andreas Dilger
+Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.
+Copyright (c) 2000-2017 Simon-Pierre Cadieux
+Copyright (c) 2000-2017 Eric S. Raymond
+Copyright (c) 2000-2017 Mans Rullgard
+Copyright (c) 2000-2017 Gilles Vollant
+Copyright (c) 2000-2017 James Yu
+Copyright (c) 2000-2017 Mandar Sahastrabuddhe
+Copyright (c) 1998-2000 Tom Lane
+Copyright (c) 1998-2000 Willem van Schaik
+Copyright (c) 1996-1997 John Bowler
+Copyright (c) 1996-1997 Kevin Bracey
+Copyright (c) 1996-1997 Sam Bushell
+Copyright (c) 1996-1997 Magnus Holmgren
+Copyright (c) 1996-1997 Greg Roelofs
+Copyright (c) 1996-1997 Tom Tanner
+Copyright (c) 1995-1996 Dave Martindale
+Copyright (c) 1995-1996 Paul Schmidt
+Copyright (c) 1995-1996 Tim Wegner
+
+LibJPEG-turbo
+Declared license: IJG AND BSD-3-Clause AND Zlib
+License text: qtbase/src/3rdparty/libjpeg/LICENSE
+License text: qtbase/src/3rdparty/libjpeg/ijg-license.txt
+License text: qtbase/src/3rdparty/libjpeg/zlib-license.txt
+Copyright (C) 2009-2022 D. R. Commander
+Copyright (C) 2015, 2020 Google, Inc.
+Copyright (C) 2019-2020 Arm Limited
+Copyright (C) 2015-2016, 2018 Matthieu Darbois
+Copyright (C) 2011-2016 Siarhei Siamashka
+Copyright (C) 2015 Intel Corporation
+Copyright (C) 2013-2014 Linaro Limited
+Copyright (C) 2013-2014 MIPS Technologies, Inc.
+Copyright (C) 2009, 2012 Pierre Ossman for Cendio AB
+Copyright (C) 2009-2011 Nokia Corporation and/or its subsidiary(-ies)
+Copyright (C) 1999-2006 MIYASAKA Masaru
+Copyright (C) 1991-2020 Thomas G. Lane, Guido Vollbeding
+
+
+PCRE2
+Declared license: BSD-3-Clause
+License text: qtbase/src/3rdparty/pcre2/LICENCE
+Copyright (c) 1997-2022 University of Cambridge
+Copyright (c) 2010-2020 Zoltan Herczeg
+
+PCRE2 - Stack-less Just-In-Time Compiler
+Declared license: BSD-2-Clause
+License text: qtbase/src/3rdparty/pcre2/LICENCE-SLJIT
+Copyright (c) 2009-2022 Zoltan Herczeg
+
+Data Compression Library (zlib)
+Declared license: Zlib
+License text: qtbase/src/3rdparty/zlib/LICENSE
+(C) 1995-2022 Jean-loup Gailly and Mark Adler
+
+Bitstream Vera Font
+Declared license: urn:dje:license:bitstream
+License text: qtbase/src/3rdparty/wasm/VERA-LICENSE
+Copyright (C) 2003 Bitstream,Inc
+
+DejaVu Fonts
+Declared license: urn:dje:license:bitstream
+License text: qtbase/src/3rdparty/wasm/DEJAVU-LICENSE
+Copyright (c) 2003 by Bitstream, Inc
+Copyright (c) 2006 by Tavmjong Bah
+(c) American Mathematical Society
+
+TIFF Software Distribution (libtiff)
+Declared license: libtiff
+License text: qtimageformats/src/3rdparty/libtiff/COPYRIGHT
+Copyright (c) 1988-1997 Sam Leffler
+Copyright (c) 1991-1997 Silicon Graphics, Inc.
+
+WebP (libwebp)
+Declared license: BSD-3-Clause
+License text: qtimageformats/src/3rdparty/libwebp/COPYING
+Copyright (c) 2010, Google Inc. All rights reserved.
+
+FreeType licensing alternative selected: FreeType Project License (FTL).
+This software is based in part on the work of the FreeType Team.
+This software is based in part on the work of the Independent JPEG Group.

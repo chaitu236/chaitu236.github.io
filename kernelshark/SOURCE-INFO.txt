@@ -1,0 +1,76 @@
+KernelShark WebAssembly source information
+
+Project: https://github.com/ni/kernelshark-wasm
+Project base revision: 5abfb44db8be9b9342578cb0ef99737c5490b58d
+Project build inputs modified: 0
+Source and patches: https://github.com/ni/kernelshark-wasm/tree/5abfb44db8be9b9342578cb0ef99737c5490b58d
+Version pins: https://github.com/ni/kernelshark-wasm/blob/5abfb44db8be9b9342578cb0ef99737c5490b58d/cmake/Versions.cmake
+Build instructions: https://github.com/ni/kernelshark-wasm/blob/5abfb44db8be9b9342578cb0ef99737c5490b58d/README.md
+Build type: MinSizeRel
+
+Retrieve the project with:
+  git clone https://github.com/ni/kernelshark-wasm.git kernelshark-wasm
+  cd kernelshark-wasm
+  git checkout --detach 5abfb44db8be9b9342578cb0ef99737c5490b58d
+
+The project build retrieves and patches the upstream sources automatically.
+For manual retrieval, run the following from the project checkout:
+  mkdir -p upstream
+
+Upstream source revisions:
+
+KERNELSHARK
+  Repository: https://git.kernel.org/pub/scm/utils/trace-cmd/kernel-shark.git
+  Revision: 60ac62e57bd4bbdb7d206d30ea0280d041287792
+  git clone https://git.kernel.org/pub/scm/utils/trace-cmd/kernel-shark.git upstream/kernelshark
+  git -C upstream/kernelshark checkout --detach 60ac62e57bd4bbdb7d206d30ea0280d041287792
+
+JSON_C
+  Repository: https://github.com/json-c/json-c.git
+  Revision: 7cee5237dc6c0831e3f9dc490394eaea44636861
+  git clone https://github.com/json-c/json-c.git upstream/json_c
+  git -C upstream/json_c checkout --detach 7cee5237dc6c0831e3f9dc490394eaea44636861
+
+LIBTRACEEVENT
+  Repository: https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git
+  Revision: e798103c0815e6642e74d9317c325b2c62681f2e
+  git clone https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git upstream/libtraceevent
+  git -C upstream/libtraceevent checkout --detach e798103c0815e6642e74d9317c325b2c62681f2e
+
+LIBTRACEFS
+  Repository: https://git.kernel.org/pub/scm/libs/libtrace/libtracefs.git
+  Revision: 03790961bf2e83b7b61fb6d326fb1076a4293adb
+  git clone https://git.kernel.org/pub/scm/libs/libtrace/libtracefs.git upstream/libtracefs
+  git -C upstream/libtracefs checkout --detach 03790961bf2e83b7b61fb6d326fb1076a4293adb
+
+TRACE_CMD
+  Repository: https://git.kernel.org/pub/scm/utils/trace-cmd/trace-cmd.git
+  Revision: d0a17b4f2e6e72662611b3b0cc25362c3dbbc419
+  git clone https://git.kernel.org/pub/scm/utils/trace-cmd/trace-cmd.git upstream/trace_cmd
+  git -C upstream/trace_cmd checkout --detach d0a17b4f2e6e72662611b3b0cc25362c3dbbc419
+
+ZSTD
+  Repository: https://github.com/facebook/zstd.git
+  Revision: f8745da6ff1ad1e7bab384bd1f9d742439278e99
+  git clone https://github.com/facebook/zstd.git upstream/zstd
+  git -C upstream/zstd checkout --detach f8745da6ff1ad1e7bab384bd1f9d742439278e99
+
+The project build scripts fetch these revisions and apply the patches
+in patches/<component>/ in filename order. Use the patches from the
+project revision above, not a newer development branch.
+
+Qt 6.4.2 source archive:
+  https://download.qt.io/archive/qt/6.4/6.4.2/single/qt-everywhere-src-6.4.2.tar.xz
+  SHA256: 689f53e6652da82fccf7c2ab58066787487339f28d1ec66a8765ad357f4976be
+  Build configuration: https://github.com/ni/kernelshark-wasm/blob/5abfb44db8be9b9342578cb0ef99737c5490b58d/containers/builder/Dockerfile
+
+Emscripten 3.1.14 sources, including bundled runtime libraries:
+  https://github.com/emscripten-core/emscripten/tree/3.1.14
+  https://github.com/emscripten-core/emscripten/archive/refs/tags/3.1.14.tar.gz
+  Toolchain image: emscripten/emsdk:3.1.14@sha256:4c3e0a0dac61430b719e82118ae9b2c7480902a2713267e80fa296d39f7ab921
+
+Build using the checked-out project's README and builder Dockerfile:
+  ./build_container.sh
+  ./build.sh
+
+Bundle asset version: 17be76a2c1960354bfeff03705919986076669b1c96e6f30db368c18153b689e

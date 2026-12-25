@@ -1,0 +1,270 @@
+<!doctype html>
+<!-- kernelshark.html from the ni/kernelshark-wasm build (see SOURCE-INFO.txt), changed to start
+     through sw.js so it can run on GitHub Pages, and to link to the source and licenses. -->
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, height=device-height, user-scalable=0">
+    <link rel="icon" type="image/svg+xml" href="assets/17be76a2c1960354bfeff03705919986076669b1c96e6f30db368c18153b689e/favicon.svg">
+
+    <title>kernelshark</title>
+    <style>
+      html, body { padding: 0; margin: 0; overflow: hidden; width: 100%; height: 100%; }
+      canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+      #qtspinner { position: absolute; inset: 0; z-index: 1; margin: 0; }
+      #dropoverlay {
+        position: absolute;
+        inset: 20px;
+        z-index: 2;
+        display: none;
+        place-items: center;
+        border: 3px dashed #1976a3;
+        background: rgba(245, 251, 253, 0.94);
+        color: #143746;
+        font: 600 24px sans-serif;
+        pointer-events: none;
+      }
+      #dropoverlay.visible { display: grid; }
+      #dropoverlay.error { border-color: #b3261e; color: #8c1d18; }
+      #dropcontent { width: min(520px, calc(100% - 48px)); text-align: center; }
+      #dropprogress { width: 100%; height: 18px; margin-top: 18px; accent-color: #1976a3; }
+    </style>
+  </head>
+  <body onload="start()">
+    <figure style="overflow:visible;" id="qtspinner">
+      <center style="margin-top:1.5em; line-height:150%">
+        <strong>Qt for WebAssembly: kernelshark</strong>
+        <div id="qtstatus"></div>
+        <div><a href="https://github.com/ni/kernelshark-wasm">Project</a> | <a href="SOURCE-INFO.txt">Source code</a> | <a href="LICENSE">License</a> | <a href="THIRD-PARTY-NOTICES.txt">Third-party notices</a></div>
+        <noscript>JavaScript is disabled. Please enable JavaScript to use this application.</noscript>
+      </center>
+    </figure>
+    <canvas id="qtcanvas"></canvas>
+    <input id="tracefilepicker" type="file" hidden>
+    <div id="dropoverlay" role="status" aria-live="polite">
+      <div id="dropcontent">
+        <div id="dropmessage"></div>
+        <progress id="dropprogress" max="200" hidden></progress>
+      </div>
+    </div>
+
+    <script type="text/javascript">
+      let qtLoader;
+      let activeTracePaths = [];
+      let dropBusy = false;
+      let dropDepth = 0;
+      let dropSequence = 0;
+      let pickerAppend = false;
+
+      function setDropOverlay(text, error = false, progress = null) {
+        const overlay = document.querySelector('#dropoverlay');
+        const progressBar = document.querySelector('#dropprogress');
+        document.querySelector('#dropmessage').textContent = text;
+        progressBar.hidden = progress === null;
+        if (progress !== null)
+          progressBar.value = progress;
+        overlay.classList.toggle('error', error);
+        overlay.classList.toggle('visible', Boolean(text));
+      }
+
+      async function loadTraceFile(file, append = false) {
+        if (dropBusy)
+          return;
+
+        const module = qtLoader && qtLoader.module();
+        if (!module || qtLoader.status !== 'Running') {
+          setDropOverlay('KernelShark is still starting', true);
+          window.setTimeout(() => setDropOverlay(''), 2500);
+          return;
+        }
+
+        dropBusy = true;
+        const safeName = file.name.replace(/[^A-Za-z0-9._-]/g, '_') || 'trace.dat';
+        const path = `/tmp/kernelshark-drop-${++dropSequence}-${safeName}`;
+
+        try {
+          const operation = append ? 'Appending' : 'Loading';
+          setDropOverlay(`${operation} ${file.name}...`, false, 0);
+          module.FS.writeFile(path, new Uint8Array(await file.arrayBuffer()));
+          module.kernelsharkLoadProgress = function(progress) {
+            const percent = Math.round(progress * 100 / 200);
+            setDropOverlay(`${operation} ${file.name}... ${percent}%`, false, progress);
+          };
+          module.kernelsharkLoadFinished = function() {
+            if (!append) {
+              for (const activeTracePath of activeTracePaths) {
+                try {
+                  module.FS.unlink(activeTracePath);
+                } catch (_) {
+                }
+              }
+              activeTracePaths = [];
+            }
+            activeTracePaths.push(path);
+            module.kernelsharkLoadProgress = undefined;
+            dropBusy = false;
+            setDropOverlay('');
+          };
+
+          const result = module.ccall(
+            'kernelshark_load_file', 'number', ['string', 'number'],
+            [path, append ? 1 : 0]);
+          if (result !== 0)
+            throw new Error('KernelShark rejected the file');
+        } catch (error) {
+          module.kernelsharkLoadFinished = undefined;
+          module.kernelsharkLoadProgress = undefined;
+          try {
+            module.FS.unlink(path);
+          } catch (_) {
+          }
+          const operation = append ? 'append' : 'load';
+          setDropOverlay(`Unable to ${operation} ${file.name}: ${error}`, true);
+          window.setTimeout(() => setDropOverlay(''), 5000);
+          dropBusy = false;
+        }
+      }
+
+      function openTraceFilePicker(append) {
+        if (dropBusy)
+          return;
+
+        if (append && activeTracePaths.length === 0) {
+          setDropOverlay('Open a trace file before appending', true);
+          window.setTimeout(() => setDropOverlay(''), 2500);
+          return;
+        }
+
+        const picker = document.querySelector('#tracefilepicker');
+        pickerAppend = append;
+        picker.value = '';
+        picker.click();
+      }
+
+      function kernelsharkOpenFilePicker() {
+        openTraceFilePicker(false);
+      }
+
+      function kernelsharkAppendFilePicker() {
+        openTraceFilePicker(true);
+      }
+
+      function installDropHandlers() {
+        document.querySelector('#tracefilepicker').addEventListener('change', event => {
+          const file = event.target.files[0];
+          const append = pickerAppend;
+          pickerAppend = false;
+          if (file)
+            loadTraceFile(file, append);
+        });
+
+        window.addEventListener('dragenter', event => {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          ++dropDepth;
+          if (!dropBusy)
+            setDropOverlay('Drop trace file to open');
+        }, true);
+
+        window.addEventListener('dragover', event => {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          event.dataTransfer.dropEffect = 'copy';
+        }, true);
+
+        window.addEventListener('dragleave', event => {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          if (--dropDepth <= 0 && !dropBusy) {
+            dropDepth = 0;
+            setDropOverlay('');
+          }
+        }, true);
+
+        window.addEventListener('drop', event => {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          dropDepth = 0;
+          const file = event.dataTransfer.files[0];
+          if (file)
+            loadTraceFile(file);
+          else
+            setDropOverlay('Drop a trace file from your computer', true);
+        }, true);
+      }
+
+      // Threads need cross-origin isolation, which sw.js provides once it is active.
+      async function start() {
+        const reloaded = 'kernelshark-reloaded';
+        const status = document.querySelector('#qtstatus');
+        const fail = () => {
+          status.textContent = 'KernelShark could not start because this browser blocked a feature it needs. ' +
+            'Try a regular (not private) window or another desktop browser.';
+        };
+
+        if (window.crossOriginIsolated) {
+          try { sessionStorage.removeItem(reloaded); } catch (_) {}
+          init();
+          return;
+        }
+
+        status.textContent = 'Preparing...';
+        try {
+          if (sessionStorage.getItem(reloaded)) {
+            sessionStorage.removeItem(reloaded);
+            fail();
+            return;
+          }
+          await navigator.serviceWorker.register('sw.js');
+          await Promise.race([
+            navigator.serviceWorker.ready,
+            new Promise((_, reject) => setTimeout(() => reject(new Error('Service worker did not start')), 10000)),
+          ]);
+          sessionStorage.setItem(reloaded, '1');
+          window.location.reload();
+        } catch (error) {
+          console.error(error);
+          fail();
+        }
+      }
+
+      function init() {
+        const spinner = document.querySelector('#qtspinner');
+        const canvas = document.querySelector('#qtcanvas');
+        const status = document.querySelector('#qtstatus');
+
+        installDropHandlers();
+        qtLoader = QtLoader({
+          path: 'assets/17be76a2c1960354bfeff03705919986076669b1c96e6f30db368c18153b689e',
+          canvasElements: [canvas],
+          showLoader: function(loaderStatus) {
+            spinner.style.display = 'block';
+            canvas.style.visibility = 'hidden';
+            status.textContent = loaderStatus + '...';
+          },
+          showError: function(errorText) {
+            status.textContent = errorText;
+            spinner.style.display = 'block';
+            canvas.style.visibility = 'hidden';
+          },
+          showExit: function() {
+            status.textContent = 'Application exit';
+            if (qtLoader.exitCode !== undefined)
+              status.textContent += ' with code ' + qtLoader.exitCode;
+            if (qtLoader.exitText !== undefined)
+              status.textContent += ' (' + qtLoader.exitText + ')';
+            spinner.style.display = 'block';
+            canvas.style.visibility = 'hidden';
+          },
+          showCanvas: function() {
+            spinner.style.display = 'none';
+            canvas.style.visibility = 'visible';
+          },
+        });
+        qtLoader.loadEmscriptenModule('kernelshark');
+      }
+    </script>
+    <script type="text/javascript" src="assets/17be76a2c1960354bfeff03705919986076669b1c96e6f30db368c18153b689e/qtloader.js"></script>
+  </body>
+</html>

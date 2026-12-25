@@ -1,0 +1,362 @@
+KernelShark WebAssembly third-party notices
+
+KernelShark: 60ac62e57bd4bbdb7d206d30ea0280d041287792
+libtraceevent: e798103c0815e6642e74d9317c325b2c62681f2e
+libtracefs: 03790961bf2e83b7b61fb6d326fb1076a4293adb
+libtracecmd: d0a17b4f2e6e72662611b3b0cc25362c3dbbc419
+json-c: 7cee5237dc6c0831e3f9dc490394eaea44636861
+Zstandard: f8745da6ff1ad1e7bab384bd1f9d742439278e99
+Qt: 6.4.2
+Emscripten: 3.1.14
+
+Upstream license texts and source notices follow. Some source license
+alternatives and build-time components are retained conservatively;
+their inclusion here does not change the combined program's license.
+Zstandard licensing alternative selected: BSD-3-Clause.
+
+kernelshark source copyright notices:
+ * Copyright (C) 2009, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2016 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2017 VMware Inc, Yordan Karadzhov (VMware) <y.karadz@gmail.com>
+ * Copyright (C) 2017 VMware Inc, Yordan Karadzhov <y.karadz@gmail.com>
+ * Copyright (C) 2017 VMware Inc, Yordan Karadzhov <ykaradzhov@vmware.com>
+ * Copyright (C) 2018 VMware Inc, Steven Rostedt <rostedt@goodmis.org>
+ * Copyright (C) 2018 VMware Inc, Yordan Karadzhov (VMware) <y.karadz@gmail.com>
+ * Copyright (C) 2018 VMware Inc, Yordan Karadzhov <y.karadz@gmail.com>
+ * Copyright (C) 2018 VMware Inc, Yordan Karadzhov <ykaradzhov@vmware.com>
+ * Copyright (C) 2018 VMware Inc, Yordan Karadzhov <ykaradzov@vmware.com>
+ * Copyright (C) 2019 VMware Inc, Yordan Karadzhov (VMware) <y.karadz@gmail.com>
+ * Copyright (C) 2019 VMware Inc, Yordan Karadzhov <y.karadz@gmail.com>
+ * Copyright (C) 2019 VMware Inc, Yordan Karadzhov <ykaradzhov@vmware.com>
+ * Copyright (C) 2019 VMware Inc, Yordan Karadzhov <ykaradzov@vmware.com>
+ * Copyright (C) 2020 VMware Inc, Yordan Karadzhov (VMware) <y.karadz@gmail.com>
+ * Copyright (C) 2020 VMware Inc, Yordan Karadzhov <ykaradzhov@vmware.com>
+ * Copyright (C) 2021 VMware Inc, Yordan Karadzhov (VMware) <y.karadz@gmail.com>
+ * Copyright 2022 VMware Inc, Yordan Karadzhov (VMware) <y.karadz@gmail.com>
+ * Copyright 2022 VMware Inc, Yordan Karadzhov <y.karadz@gmail.com>
+
+libtraceevent source copyright notices:
+ *    - Copyright (C) 2009  Frederic Weisbecker,
+ * Copyright (C) 2009 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2009, 2010 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2010 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+
+libtracefs source copyright notices:
+   Copyright (C) 1984, 1989-1990, 2000-2015, 2018-2021 Free Software Foundation,
+ * Copyright (C) 2008, 2009, 2010 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2019, VMware, Tzvetomir Stoyanov <tz.stoyanov@gmail.com>
+ * Copyright (C) 2021 VMware Inc, Steven Rostedt <rostedt@goodmis.org>
+ * Copyright (C) 2021, VMware, Tzvetomir Stoyanov <tz.stoyanov@gmail.com>
+ * Copyright (C) 2022 Google Inc, Steven Rostedt <rostedt@goodmis.org>
+ * Copyright (C) 2022, VMware, Tzvetomir Stoyanov <tz.stoyanov@gmail.com>
+ * Copyright (C) 2023 Google Inc, Steven Rostedt <rostedt@goodmis.org>
+ * Copyright (C) 2023 Google LLC, Steven Rostedt <rostedt@goodmis.org>
+
+trace_cmd source copyright notices:
+ * Copyright (C) 2008, 2009, 2010 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2009 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2009, 2010 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2009, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2010 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2013 Hitachi, Ltd.
+ * Copyright (C) 2014 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2014, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2015 Red Hat Inc, Steven Rostedt <srostedt@redhat.com>
+ * Copyright (C) 2018 VMware Inc, Steven Rostedt <rostedt@goodmis.org>
+ * Copyright (C) 2019, VMware, Tzvetomir Stoyanov <tz.stoyanov@gmail.com>
+ * Copyright (C) 2019, VMware, Tzvetomir Stoyanov tz.stoyanov@gmail.com>
+ * Copyright (C) 2020, VMware, Tzvetomir Stoyanov tz.stoyanov@gmail.com>
+ * Copyright (C) 2021, VMware, Tzvetomir Stoyanov <tz.stoyanov@gmail.com>
+ * Copyright (C) 2021, VMware, Tzvetomir Stoyanov tz.stoyanov@gmail.com>
+ * Copyright (C) 2022, Google Inc, Steven Rostedt <rostedt@goodmis.org>
+ * Copyright (C) 2022, Sebastian Andrzej Siewior <sebastian@breakpoint.cc>
+ * Copyright (C) 2023 Google, Steven Rostedt <rostedt@goodmis.org>
+
+json_c source copyright notices:
+ * Copyright (c) 2004, 2005 Metaparadigm Pte. Ltd.
+ * Copyright (c) 2008-2009 Yahoo! Inc.  All rights reserved.
+ * Copyright (c) 2009 Hewlett-Packard Development Company, L.P.
+ * Copyright (c) 2012 Eric Haszlakiewicz
+ * Copyright (c) 2012,2017 Eric Haszlakiewicz
+ * Copyright (c) 2013 Metaparadigm Pte. Ltd.
+ * Copyright (c) 2016 Alexadru Ardelean.
+ * Copyright (c) 2016 Alexandru Ardelean.
+ * Copyright (c) 2016 Eric Haszlakiewicz
+ * Copyright (c) 2020 Eric Hawicz
+ * Copyright (c) 2021 Alexadru Ardelean.
+ * Copyright (c) 2021 Alexandru Ardelean.
+ * Copyright (c) 2023 Eric Hawicz
+ * The copyrights to the contents of this file are licensed under the MIT License
+* Copyright (c) 2009-2012 Hewlett-Packard Development Company, L.P.
+/* Copyright (C) 2016 by Rainer Gerhards
+
+zstd source copyright notices:
+       * Redistributions of source code must retain the above copyright
+    * Redistributions of source code must retain the above copyright
+    Copyright (C) 2014-2016, Yann Collet.
+    copyright notice, this list of conditions and the following disclaimer
+   Copyright (C) 2013-2015, Yann Collet.
+   copyright notice, this list of conditions and the following disclaimer
+ * Copyright (c) 2003-2008 Yuta Mori All Rights Reserved.
+ * Copyright (c) 2016 Tino Reichardt
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ * Copyright (c) Yann Collet - Meta Platforms, Inc
+ * Copyright (c) Yann Collet, Meta Platforms, Inc. and affiliates.
+ * The above copyright notice and this permission notice shall be
+
+libtracefs generated parser:
+/* A Bison parser, made by GNU Bison 3.8.2.  */
+
+/* Bison implementation for Yacc-like parsers in C
+
+   Copyright (C) 1984, 1989-1990, 2000-2015, 2018-2021 Free Software Foundation,
+   Inc.
+
+   This program is free software: you can redistribute it and/or modify
+   it under the terms of the GNU General Public License as published by
+   the Free Software Foundation, either version 3 of the License, or
+   (at your option) any later version.
+
+   This program is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+   GNU General Public License for more details.
+
+   You should have received a copy of the GNU General Public License
+   along with this program.  If not, see <https://www.gnu.org/licenses/>.  */
+
+/* As a special exception, you may create a larger work that contains
+   part or all of the Bison parser skeleton and distribute that work
+   under terms of your choice, so long as that work isn't itself a
+   parser generator using the skeleton or a modified version thereof
+   as a parser skeleton.  Alternatively, if you modify or redistribute
+   the parser skeleton itself, you may (at your option) remove this
+   special exception, which will cause the skeleton and the resulting
+   Bison output files to be licensed under the GNU General Public
+   License without this special exception.
+
+   This special exception was added by the Free Software Foundation in
+   version 2.2 of Bison.  */
+
+
+Qt 6.4.2 for WebAssembly
+Copyright (C) The Qt Company Ltd. and other contributors.
+Open-source WASM platform and loader: GPL version 3.
+Source license alternatives and dependency notices are retained below.
+
+HarfBuzz-NG
+Declared license: MIT
+License text: qtbase/src/3rdparty/harfbuzz-ng/COPYING
+Copyright © 2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020  Google, Inc.
+Copyright © 2018,2019,2020  Ebrahim Byagowi
+Copyright © 2019,2020  Facebook, Inc.
+Copyright © 2012  Mozilla Foundation
+Copyright © 2011  Codethink Limited
+Copyright © 2008,2010  Nokia Corporation and/or its subsidiary(-ies)
+Copyright © 2009  Keith Stribley
+Copyright © 2009  Martin Hosken and SIL International
+Copyright © 2007  Chris Wilson
+Copyright © 2005,2006,2020,2021  Behdad Esfahbod
+Copyright © 2005  David Turner
+Copyright © 2004,2007,2008,2009,2010  Red Hat, Inc.
+Copyright © 1998-2004  David Turner and Werner Lemberg
+
+
+Freetype 2
+Declared license: FTL OR GPL-2.0
+License text: qtbase/src/3rdparty/freetype/LICENSE.txt
+Copyright (c) 2007-2014 Adobe Systems Incorporated
+Copyright (c) 2004-2022 Albert Chin-A-Young
+Copyright (c) 2018-2022 Armin Hasitzka, David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2000 Computing Research Labs, New Mexico State University
+Copyright (c) 2018-2022 David Turner, Robert Wilhelm, Dominik Rottsches, and Werner Lemberg
+Copyright (c) 2004-2022 David Turner, Robert Wilhelm, Werner Lemberg and George Williams
+Copyright (c) 2022 David Turner, Robert Wilhelm, Werner Lemberg, and Moazin Khatti
+Copyright (c) 2008-2022 David Turner, Robert Wilhelm, Werner Lemberg, and suzuki toshiya
+Copyright (c) 2003-2022 David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2005-2022 David Turner
+Copyright (c) 2007-2022 Derek Clegg and Michael Toftdal
+Copyright (c) 2007 Dmitry Timoshkov
+Copyright (c) 2001-2015 Francesco Zappa Nardelli
+Copyright (c) 2005, 2007, 2008, 2013 George Williams
+Copyright (c) 2013 Google, Inc. Google Author(s) Behdad Esfahbod
+Copyright (c) 2013-2022 Google, Inc.
+Copyright (c) 2003 Huw D M Davies for Codeweavers
+Copyright (c) 2010-2022 Joel Klinghed
+Copyright (c) 1996-2022 Just van Rossum, David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2003-2022 Masatake YAMATO and Redhat K.K.
+Copyright (c) 2004-2022 Masatake YAMATO, Redhat K.K, David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2019-2022 Nikhil Ramakrishnan, David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2009-2022 Oran Agra and Mickey Gabel
+Copyright (c) 2007-2022 Rahul Bhalerao <rahul.bhalerao@redhat.com>
+Copyright (c) 2002-2022 Roberto Alameda
+Copyright (c) 2015-2022 Werner Lemberg
+Copyright (c) 2004-2022 suzuki toshiya, Masatake YAMATO, Red Hat K.K., David Turner, Robert Wilhelm, and Werner Lemberg
+
+Freetype 2 - zlib
+Declared license: Zlib
+License text: qtbase/src/3rdparty/freetype/ZLIB-LICENSE.txt
+Copyright (C) 1995-2022 Jean-loup Gailly and Mark Adler
+
+Freetype 2 - Bitmap Distribution Format (BDF) support
+Declared license: MIT
+License text: qtbase/src/3rdparty/freetype/BDF-LICENSE.txt
+Copyright (c) 2000 Computing Research Labs, New Mexico State University
+Copyright (c) 2001-2014 Francesco Zappa Nardelli
+
+Freetype 2 - Portable Compiled Format (PCF) support
+Declared license: MIT AND MIT-open-group
+License text: qtbase/src/3rdparty/freetype/PCF-LICENSE.txt
+Copyright (c) 2001, 2012 David Turner, Robert Wilhelm, and Werner Lemberg
+Copyright (c) 2000-2014 Francesco Zappa Nardelli
+Copyright (c) 1990, 1994, 1998 The Open Group
+
+LibPNG
+Declared license: Libpng AND libpng-2.0
+License text: qtbase/src/3rdparty/libpng/LICENSE
+Copyright (c) 1995-2022 The PNG Reference Library Authors
+Copyright (c) 2000-2022 Cosmin Truta
+Copyright (c) 1998-2018 Glenn Randers-Pehrson
+Copyright (c) 1996-1997 Andreas Dilger
+Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.
+Copyright (c) 2000-2017 Simon-Pierre Cadieux
+Copyright (c) 2000-2017 Eric S. Raymond
+Copyright (c) 2000-2017 Mans Rullgard
+Copyright (c) 2000-2017 Gilles Vollant
+Copyright (c) 2000-2017 James Yu
+Copyright (c) 2000-2017 Mandar Sahastrabuddhe
+Copyright (c) 1998-2000 Tom Lane
+Copyright (c) 1998-2000 Willem van Schaik
+Copyright (c) 1996-1997 John Bowler
+Copyright (c) 1996-1997 Kevin Bracey
+Copyright (c) 1996-1997 Sam Bushell
+Copyright (c) 1996-1997 Magnus Holmgren
+Copyright (c) 1996-1997 Greg Roelofs
+Copyright (c) 1996-1997 Tom Tanner
+Copyright (c) 1995-1996 Dave Martindale
+Copyright (c) 1995-1996 Paul Schmidt
+Copyright (c) 1995-1996 Tim Wegner
+
+LibJPEG-turbo
+Declared license: IJG AND BSD-3-Clause AND Zlib
+License text: qtbase/src/3rdparty/libjpeg/LICENSE
+License text: qtbase/src/3rdparty/libjpeg/ijg-license.txt
+License text: qtbase/src/3rdparty/libjpeg/zlib-license.txt
+Copyright (C) 2009-2022 D. R. Commander
+Copyright (C) 2015, 2020 Google, Inc.
+Copyright (C) 2019-2020 Arm Limited
+Copyright (C) 2015-2016, 2018 Matthieu Darbois
+Copyright (C) 2011-2016 Siarhei Siamashka
+Copyright (C) 2015 Intel Corporation
+Copyright (C) 2013-2014 Linaro Limited
+Copyright (C) 2013-2014 MIPS Technologies, Inc.
+Copyright (C) 2009, 2012 Pierre Ossman for Cendio AB
+Copyright (C) 2009-2011 Nokia Corporation and/or its subsidiary(-ies)
+Copyright (C) 1999-2006 MIYASAKA Masaru
+Copyright (C) 1991-2020 Thomas G. Lane, Guido Vollbeding
+
+
+PCRE2
+Declared license: BSD-3-Clause
+License text: qtbase/src/3rdparty/pcre2/LICENCE
+Copyright (c) 1997-2022 University of Cambridge
+Copyright (c) 2010-2020 Zoltan Herczeg
+
+PCRE2 - Stack-less Just-In-Time Compiler
+Declared license: BSD-2-Clause
+License text: qtbase/src/3rdparty/pcre2/LICENCE-SLJIT
+Copyright (c) 2009-2022 Zoltan Herczeg
+
+Data Compression Library (zlib)
+Declared license: Zlib
+License text: qtbase/src/3rdparty/zlib/LICENSE
+(C) 1995-2022 Jean-loup Gailly and Mark Adler
+
+Bitstream Vera Font
+Declared license: urn:dje:license:bitstream
+License text: qtbase/src/3rdparty/wasm/VERA-LICENSE
+Copyright (C) 2003 Bitstream,Inc
+
+DejaVu Fonts
+Declared license: urn:dje:license:bitstream
+License text: qtbase/src/3rdparty/wasm/DEJAVU-LICENSE
+Copyright (c) 2003 by Bitstream, Inc
+Copyright (c) 2006 by Tavmjong Bah
+(c) American Mathematical Society
+
+TIFF Software Distribution (libtiff)
+Declared license: libtiff
+License text: qtimageformats/src/3rdparty/libtiff/COPYRIGHT
+Copyright (c) 1988-1997 Sam Leffler
+Copyright (c) 1991-1997 Silicon Graphics, Inc.
+
+WebP (libwebp)
+Declared license: BSD-3-Clause
+License text: qtimageformats/src/3rdparty/libwebp/COPYING
+Copyright (c) 2010, Google Inc. All rights reserved.
+
+FreeType licensing alternative selected: FreeType Project License (FTL).
+This software is based in part on the work of the FreeType Team.
+This software is based in part on the work of the Independent JPEG Group.
+
+KernelShark favicon (KS_icon_shark.svg)
+Creator: Stela Stamenkova; contributed to the KernelShark project.
+License: Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+Source: https://git.kernel.org/pub/scm/utils/trace-cmd/kernel-shark.git/tree/icons/KS_icon_shark.svg?id=60ac62e57bd4bbdb7d206d30ea0280d041287792
+Attribution: https://lore.kernel.org/linux-trace-devel/20190607095056.14666-2-ykaradzhov@vmware.com/
+Copied unchanged from upstream; filename changed to favicon.svg.
+
+Full license and notice files:
+LICENSES/kernelshark/GPL-2.0
+LICENSES/kernelshark/LGPL-2.1
+LICENSES/libtraceevent/GPL-2.0
+LICENSES/libtraceevent/LGPL-2.1
+LICENSES/libtracefs/GPL-2.0
+LICENSES/libtracefs/LGPL-2.1
+LICENSES/trace_cmd/GPL-2.0
+LICENSES/trace_cmd/LGPL-2.1
+LICENSES/json_c/COPYING
+LICENSES/zstd/LICENSE
+LICENSES/emscripten/LICENSE
+LICENSES/emscripten/AUTHORS
+LICENSES/emscripten/libcxx/LICENSE.TXT
+LICENSES/emscripten/libcxxabi/LICENSE.TXT
+LICENSES/emscripten/libunwind/LICENSE.TXT
+LICENSES/emscripten/compiler-rt/LICENSE.TXT
+LICENSES/emscripten/musl/COPYRIGHT
+LICENSES/qt/LICENSE.GPL2
+LICENSES/qt/LICENSE.GPL3
+LICENSES/qt/LICENSE.GPL3-EXCEPT
+LICENSES/qt/LICENSE.LGPL3
+LICENSES/qt/qtbase/src/3rdparty/harfbuzz-ng/qt_attribution.json
+LICENSES/qt/qtbase/src/3rdparty/harfbuzz-ng/COPYING
+LICENSES/qt/qtbase/src/3rdparty/freetype/qt_attribution.json
+LICENSES/qt/qtbase/src/3rdparty/freetype/LICENSE.txt
+LICENSES/qt/qtbase/src/3rdparty/freetype/ZLIB-LICENSE.txt
+LICENSES/qt/qtbase/src/3rdparty/freetype/BDF-LICENSE.txt
+LICENSES/qt/qtbase/src/3rdparty/freetype/PCF-LICENSE.txt
+LICENSES/qt/qtbase/src/3rdparty/libpng/qt_attribution.json
+LICENSES/qt/qtbase/src/3rdparty/libpng/LICENSE
+LICENSES/qt/qtbase/src/3rdparty/libjpeg/qt_attribution.json
+LICENSES/qt/qtbase/src/3rdparty/libjpeg/LICENSE
+LICENSES/qt/qtbase/src/3rdparty/libjpeg/ijg-license.txt
+LICENSES/qt/qtbase/src/3rdparty/libjpeg/zlib-license.txt
+LICENSES/qt/qtbase/src/3rdparty/libjpeg/COPYRIGHT.txt
+LICENSES/qt/qtbase/src/3rdparty/pcre2/qt_attribution.json
+LICENSES/qt/qtbase/src/3rdparty/pcre2/LICENCE
+LICENSES/qt/qtbase/src/3rdparty/pcre2/LICENCE-SLJIT
+LICENSES/qt/qtbase/src/3rdparty/zlib/qt_attribution.json
+LICENSES/qt/qtbase/src/3rdparty/zlib/LICENSE
+LICENSES/qt/qtbase/src/3rdparty/wasm/qt_attribution.json
+LICENSES/qt/qtbase/src/3rdparty/wasm/VERA-LICENSE
+LICENSES/qt/qtbase/src/3rdparty/wasm/DEJAVU-LICENSE
+LICENSES/qt/qtimageformats/src/3rdparty/libtiff/qt_attribution.json
+LICENSES/qt/qtimageformats/src/3rdparty/libtiff/COPYRIGHT
+LICENSES/qt/qtimageformats/src/3rdparty/libwebp/qt_attribution.json
+LICENSES/qt/qtimageformats/src/3rdparty/libwebp/COPYING
+LICENSES/qt/qtimageformats/src/3rdparty/libwebp/PATENTS
+LICENSES/qt/THIRD-PARTY-NOTICES.txt
+LICENSES/qt/qt-version.txt
+LICENSES/qt/FILES.sha256
+LICENSES/kernelshark/CC_BY-4.0
