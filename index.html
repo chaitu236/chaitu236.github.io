@@ -181,7 +181,8 @@
         <script>
             const links=[...document.querySelectorAll('nav a')], secs=links.map(a=>document.querySelector(a.hash));
             function mark(){
-              let i=0; secs.forEach((s,n)=>{ if(s.getBoundingClientRect().top<innerHeight*0.35) i=n; });
+              let i=0; secs.forEach((s,n)=>{ if(s.getBoundingClientRect().top<Math.min(innerHeight*0.2,200)) i=n; });
+              if(scrollY<10) i=0;
               if(scrollY>0 && innerHeight+scrollY>=document.documentElement.scrollHeight-2) { i=secs.length-1; const h=links.findIndex(a=>a.hash===location.hash); if(h>=0 && secs[h].getBoundingClientRect().top>=0) i=h; }
               links.forEach((a,n)=>n===i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
             }
