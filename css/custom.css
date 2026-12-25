@@ -1,6 +1,47 @@
 /* Site-specific overrides, loaded after the Start Bootstrap theme in styles.css */
 body {
+  --site-font: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--site-font);
   color: #495057;
+}
+
+h1, h2, h3, h4, h5, h6,
+.subheading,
+#sideNav .navbar-nav .nav-item .nav-link {
+  font-family: var(--site-font);
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 6vw, 3.75rem);
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: clamp(1.65rem, 4vw, 2.1rem);
+}
+
+h3 {
+  font-size: 1.35rem;
+}
+
+h4 {
+  font-size: 1.15rem;
+}
+
+.subheading {
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+#sideNav .navbar-nav .nav-item .nav-link {
+  font-weight: 500;
 }
 
 section.resume-section {
